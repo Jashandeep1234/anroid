@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sentinel_blue">#FF1A237E</color>
+    <color name="sentinel_blue_light">#FF534BAE</color>
+    <color name="sentinel_blue_dark">#FF000051</color>
+    <color name="sentinel_teal">#FF00897B</color>
+    <color name="sentinel_teal_light">#FF4DB6AC</color>
+    <color name="authentic_green">#FF2E7D32</color>
+    <color name="authentic_green_light">#FF60AD5E</color>
+    <color name="warning_orange">#FFF57C00</color>
+    <color name="alert_red">#FFC62828</color>
+    <color name="alert_red_light">#FFEF5350</color>
+    <color name="background_dark">#FF121212</color>
+    <color name="surface_dark">#FF1E1E1E</color>
+    <color name="surface_light">#FF2C2C2C</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_muted">#FF757575</color>
+</resources>

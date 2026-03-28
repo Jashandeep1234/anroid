@@ -1,0 +1,55 @@
+# TensorFlow Lite Model Placeholder
+
+This directory should contain the deepfake detection model file:
+`deepfake_detector.tflite`
+
+## Model Requirements
+
+The model should be an INT8 quantized TensorFlow Lite model with the following specifications:
+
+### Input
+- **Shape**: `[1, 224, 224, 3]`
+- **Type**: `float32` (normalized 0-1)
+- **Format**: RGB face image, resized to 224x224
+
+### Output
+The model should output a tensor with at least 4 values:
+- **Index 0**: Facial consistency signal (0-1)
+- **Index 1**: Temporal coherence signal (0-1)
+- **Index 2**: Biological signal score (0-1)
+- **Index 3**: Texture analysis score (0-1)
+
+Optional additional outputs:
+- **Index 4**: Confidence score (0-1)
+- **Index 5+**: Intermediate features
+
+## Model Training
+
+To train your own deepfake detection model, consider:
+
+1. **Datasets**:
+   - FaceForensics++
+   - Deepfake Detection Challenge (DFDC)
+   - Celeb-DF
+
+2. **Architecture**:
+   - EfficientNet-Lite backbone
+   - MobileNetV3 backbone
+   - Custom CNN with attention
+
+3. **Training**:
+   - Frame-level classification
+   - Temporal modeling (3D CNN or LSTM)
+   - Multi-task learning for signal decomposition
+
+## Integration
+
+1. Place your trained model as `deepfake_detector.tflite` in this directory
+2. The app will automatically load it on startup
+3. Ensure the model is optimized for mobile inference
+
+## Performance Targets
+
+- Model size: < 20MB
+- Inference time: < 50ms on mid-range devices
+- Accuracy: > 90% on benchmark datasets

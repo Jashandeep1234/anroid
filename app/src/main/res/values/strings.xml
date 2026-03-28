@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sentinel</string>
+    <string name="app_description">Offline Deepfake Detection</string>
+    <string name="camera_permission_title">Camera Permission Required</string>
+    <string name="camera_permission_description">Sentinel needs camera access to analyze videos and detect deepfakes in real-time.</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="analyzing">Analyzing...</string>
+    <string name="no_face_detected">No face detected</string>
+    <string name="likely_authentic">Likely Authentic</string>
+    <string name="possibly_authentic">Possibly Authentic</string>
+    <string name="possibly_manipulated">Possibly Manipulated</string>
+    <string name="likely_manipulated">Likely Manipulated</string>
+    <string name="confidence_label">Confidence</string>
+    <string name="processing_fps">Processing: %1$.1f FPS</string>
+    <string name="frames_processed">%1$d frames processed</string>
+</resources>
